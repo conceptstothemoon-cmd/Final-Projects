@@ -11,7 +11,7 @@ The steps below are the same for both. Each version is a single file, `cim-bid-s
 
 ## Step 1: Download the zip
 
-1. Sign in to GitHub. This repository is private, so you need to be invited to it first.
+1. This repository is public, so you don't need to sign in to GitHub to download it.
 2. Open the [Sales Skill folder](Sales%20Skill/) or the [Skill folder](Skill/) and click **cim-bid-screener.zip**.
 3. Click the **download icon** (the arrow pointing down, at the top right of the file view). The file saves to your Downloads folder.
 
