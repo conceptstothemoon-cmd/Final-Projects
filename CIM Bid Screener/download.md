@@ -1,6 +1,13 @@
 # How to download the CIM Bid Screener skill
 
-The skill is a single file, `cim-bid-screener.zip`. You download it from GitHub, then upload it to Claude. You don't need to unzip it.
+There are two versions of the skill. Pick one: they share a name, so Claude can only have one installed at a time.
+
+| Version | Folder | Best for |
+|---|---|---|
+| **Sales** | [Sales Skill](Sales%20Skill/) | The Sales department: sorting invites, drafting replies, bid specs to an Innergy opportunity file with spec requirements and RFIs, and estimate questions. See its [README](Sales%20Skill/README.md). |
+| **Original** | [Skill](Skill/) | Screening with the rules in a script and a settings file, estimate questions, and win rates from a bid history file. See its [README](Skill/README.md). |
+
+The steps below are the same for both. Each version is a single file, `cim-bid-screener.zip`, in its folder. You download it from GitHub, then upload it to Claude. You don't need to unzip it.
 
 ## Step 1: Download the zip
 
