@@ -1,0 +1,9 @@
+Example Clinic estimate,,,,,
+Origin,Location,Name,Quantity Count,Quantity,UoM,Fabrication Hours,Material Cost,Grand Total Cost,Margin,Grand Total Price
+Base Bid,,,,,,,,,,
+,101 NURSE STATION,PL-1 Base cabinet with 2 doors,4,12,LF,10,"$1,200",3000,25%,"$4,000"
+,101 NURSE STATION,SS-1 Countertop,1,12,LF,4,800,1500,25,2000
+,205 NURSE STATION,PL-1 Base cabinet with 2 doors,3,9,LF,8,900,2250,25,3000
+,263 EXAM,PL-1 Wall cabinet,2,6,LF,3,400,900,25,1200
+Alternate 1,,,,,,,,,,
+,263 EXAM,Cut & Add,1,1,EA,0,0,500,0,500

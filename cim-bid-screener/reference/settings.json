@@ -1,0 +1,16 @@
+{
+  "homeStates": ["CO", "WY", "NE", "KS", "OK", "NM", "UT"],
+  "dueSoonDays": 7,
+  "unlisted": "decline",
+  "busyDays": 3,
+  "busyCount": 4,
+  "smallScopeWords": ["restroom", "countertop", "solid surface"],
+  "flags": {
+    "dueSoon": true, "outOfArea": true, "dd": true, "hardBid": true, "noLink": true,
+    "watch": true, "check": true, "award": true, "sameProject": true, "busy": true,
+    "smallScope": true, "offPlatform": true, "pastDue": true
+  },
+  "segments": ["Large Healthcare", "K-12 School", "Office TI", "Higher Ed", "Hospitality", "Luxury Living", "Med Office Bldg", "Entertainment", "Government", "Miscellaneous"],
+  "awardBasis": ["Negotiated", "Hard Bid", "Don't Know"],
+  "bidTypes": ["Award", "Budget", "RoM"]
+}

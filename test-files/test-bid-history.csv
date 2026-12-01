@@ -1,0 +1,14 @@
+Project,GC,Segment,State,Award basis,Bid date,Our price,Outcome,Why
+Example Hospital Wing,Summit Ridge Builders,Large Healthcare,CO,Negotiated,2025-03-01,620000,Won,Repeat client
+Example Surgery Center,Summit Ridge Builders,Large Healthcare,CO,Negotiated,2025-06-15,410000,Won,
+Example Clinic Remodel,Summit Ridge Builders,Med Office Bldg,CO,Hard Bid,2025-09-10,180000,Lost,Lost on price
+Example ER Addition,Summit Ridge Builders,Large Healthcare,CO,Negotiated,2026-02-20,850000,Won,Good relationship with PM
+Example Middle School,FRC,K-12 School,CO,Hard Bid,2025-04-01,300000,Lost,Low bidder won
+Example High School,Front Range Constructors,K-12 School,CO,Hard Bid,2025-08-01,450000,Lost,
+Example Elementary,Front Range Constructors,K-12 School,CO,Hard Bid,2026-01-10,220000,Lost,Lost on price
+Example Office Build-out,Prairie Wind Construction,Office TI,CO,Negotiated,2025-05-05,95000,Won,
+Example Bank Branch,Prairie Wind Construction,Office TI,CO,Negotiated,2025-07-07,120000,Won,
+Example Law Office,Prairie Wind Construction,Office TI,CO,Hard Bid,2025-11-11,140000,Won,Fast schedule fit our shop
+Example Dental Office,Prairie Wind Construction,Office TI,CO,Hard Bid,2026-03-03,80000,Lost,
+Example Casino,Fastline Build Group,Entertainment,NV,Hard Bid,2024-10-01,500000,Lost,Slow pay on prior job
+Example Boise Library,Some Other GC,Government,ID,Hard Bid,2025-02-02,200000,Declined,Too far
