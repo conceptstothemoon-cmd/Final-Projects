@@ -1,0 +1,235 @@
+{
+ "apparel": {
+  "active": true,
+  "events": [
+   "Hire"
+  ],
+  "label": "Apparel role (PM/PC/APM, installer, delivery, sales, safety)?",
+  "options": [],
+  "order": 11,
+  "type": "yesno"
+ },
+ "badged": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Badged role (installer, delivery, material handler, PM/APM, safety)?",
+  "options": [],
+  "order": 4,
+  "type": "yesno"
+ },
+ "benefits_eligible": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer",
+   "Departure"
+  ],
+  "label": "Benefit eligible?",
+  "options": [],
+  "order": 15,
+  "type": "yesno"
+ },
+ "company_email": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer",
+   "Departure"
+  ],
+  "label": "Concepts email account?",
+  "options": [],
+  "order": 10,
+  "type": "yesno"
+ },
+ "company_vehicle": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Drives a company truck or vehicle?",
+  "options": [],
+  "order": 3,
+  "type": "yesno"
+ },
+ "confidential_dept": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Department requires a confidentiality agreement?",
+  "options": [],
+  "order": 7,
+  "type": "derived"
+ },
+ "credit_card": {
+  "active": true,
+  "events": [
+   "Departure"
+  ],
+  "label": "Company credit card holder?",
+  "options": [],
+  "order": 12,
+  "type": "yesno"
+ },
+ "departure_type": {
+  "active": true,
+  "events": [
+   "Departure"
+  ],
+  "label": "Voluntary or involuntary?",
+  "options": [
+   "Voluntary",
+   "Involuntary"
+  ],
+  "order": 19,
+  "type": "choice"
+ },
+ "drives": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Drives on the clock (including periodic drivers)?",
+  "options": [],
+  "order": 1,
+  "type": "yesno"
+ },
+ "equipment": {
+  "active": true,
+  "events": [
+   "Departure"
+  ],
+  "label": "Issued devices or equipment?",
+  "options": [],
+  "order": 14,
+  "type": "yesno"
+ },
+ "key_employee": {
+  "active": true,
+  "events": [
+   "Departure"
+  ],
+  "label": "Key employee (announce to all staff)?",
+  "options": [],
+  "order": 18,
+  "type": "yesno"
+ },
+ "keys": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer",
+   "Departure"
+  ],
+  "label": "Keys issued?",
+  "options": [],
+  "order": 9,
+  "type": "yesno"
+ },
+ "new_manager": {
+  "active": true,
+  "events": [
+   "Transfer"
+  ],
+  "label": "Manager changes?",
+  "options": [],
+  "order": 21,
+  "type": "yesno"
+ },
+ "out_of_state": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Works or moves out of state?",
+  "options": [],
+  "order": 5,
+  "type": "yesno"
+ },
+ "personal_vehicle": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer"
+  ],
+  "label": "Uses a personal vehicle for work?",
+  "options": [],
+  "order": 2,
+  "type": "yesno"
+ },
+ "phone": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer",
+   "Departure"
+  ],
+  "label": "Company phone issued?",
+  "options": [],
+  "order": 8,
+  "type": "yesno"
+ },
+ "state": {
+  "active": true,
+  "events": [
+   "Hire",
+   "Transfer",
+   "Departure"
+  ],
+  "label": "Work state (CO, AZ, ...)",
+  "options": [
+   "CO",
+   "AZ",
+   "Other"
+  ],
+  "order": 6,
+  "type": "choice"
+ },
+ "store_account": {
+  "active": true,
+  "events": [
+   "Departure"
+  ],
+  "label": "Home Depot / Lowe's authorized user?",
+  "options": [],
+  "order": 13,
+  "type": "yesno"
+ },
+ "text_consent": {
+  "active": true,
+  "events": [
+   "Hire"
+  ],
+  "label": "Consented to text messages?",
+  "options": [],
+  "order": 17,
+  "type": "yesno"
+ },
+ "wage_change": {
+  "active": true,
+  "events": [
+   "Transfer"
+  ],
+  "label": "Wage changes?",
+  "options": [],
+  "order": 20,
+  "type": "yesno"
+ },
+ "wotc_8850": {
+  "active": true,
+  "events": [
+   "Hire"
+  ],
+  "label": "Form 8850 checked on application?",
+  "options": [],
+  "order": 16,
+  "type": "yesno"
+ }
+}
