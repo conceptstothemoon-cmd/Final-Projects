@@ -1,0 +1,74 @@
+{
+ "Accounting and Finance": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 4
+ },
+ "Delivery": {
+  "confidential": false,
+  "badged": true,
+  "apparel": true,
+  "order": 3
+ },
+ "Engineering": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 7
+ },
+ "Estimating": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 5
+ },
+ "Field (installers)": {
+  "confidential": false,
+  "badged": true,
+  "apparel": true,
+  "order": 1
+ },
+ "Human Resources": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 9
+ },
+ "Operations": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 10
+ },
+ "Project Management": {
+  "confidential": true,
+  "badged": true,
+  "apparel": true,
+  "order": 8
+ },
+ "Purchasing": {
+  "confidential": true,
+  "badged": false,
+  "apparel": false,
+  "order": 11
+ },
+ "Safety": {
+  "confidential": false,
+  "badged": true,
+  "apparel": true,
+  "order": 12
+ },
+ "Sales": {
+  "confidential": true,
+  "badged": false,
+  "apparel": true,
+  "order": 6
+ },
+ "Shop": {
+  "confidential": false,
+  "badged": false,
+  "apparel": false,
+  "order": 2
+ }
+}

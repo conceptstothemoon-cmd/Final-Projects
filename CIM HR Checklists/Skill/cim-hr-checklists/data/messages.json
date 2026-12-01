@@ -1,0 +1,77 @@
+{
+ "announce_format": {
+  "label": "Announcement format",
+  "opening": "Hi everyone,",
+  "order": 0,
+  "signoff": "Thank you,\nMeheerah\nHuman Resources",
+  "to": "All staff",
+  "toAddress": ""
+ },
+ "cobra_notice": {
+  "body": "Hello,\n\n{name}'s last day with Concepts in Millwork is {date}. Please watch for the COBRA notice once coverage ends.\n\nThank you,\nMeheerah",
+  "label": "COBRA notice",
+  "order": 6,
+  "subject": "Upcoming termination: {name}",
+  "to": "COBRA representative",
+  "when": "Benefit-eligible departures. Due the day after the last day."
+ },
+ "departure_involuntary": {
+  "body": "{name} is no longer with Concepts in Millwork as of {date}. Effective now, please send {department} questions to {manager}.\n\nIf you have other questions, please come to me directly.",
+  "group": "announce",
+  "label": "Departure: involuntary",
+  "order": 4,
+  "subject": "Staffing update: {department}",
+  "when": "Key employees only. Calendar reminder the day after the last day. Keep it brief and factual; don't give a reason."
+ },
+ "departure_voluntary": {
+  "body": "{preferred_name}, our {title} in {department}, has decided to move on from Concepts. {first_name}'s last day will be {date}.\n\n[[{note}]]\n\nPlease take a moment to thank {first_name} before then and wish them well. After {date}, please send {department} questions to {manager}.",
+  "group": "announce",
+  "label": "Departure: voluntary",
+  "order": 3,
+  "subject": "{first_name} is moving on",
+  "when": "Key employees only. Calendar reminder 2 days before the last day."
+ },
+ "disability_form": {
+  "body": "Employee: {name}\nJob title: {title}\nHire date: {date}",
+  "group": "details",
+  "label": "Disability form details",
+  "order": 8,
+  "subject": "{name}: job title and hire date",
+  "to": "the disability carrier's form",
+  "when": "Every hire, day 1. Not an email: copy these into the carrier's form."
+ },
+ "new_hire_announce": {
+  "body": "Please welcome {preferred_name}, who joins our {department} team as {title} on {date}[[, reporting to {manager}]].\n\n[[{note}]]\n\nSay hello when you see them!",
+  "group": "announce",
+  "label": "New hire",
+  "order": 1,
+  "subject": "Welcome {first_name} to Concepts!",
+  "to": "All staff",
+  "when": "Every hire. Calendar reminder in week 1."
+ },
+ "promotion_announce": {
+  "body": "{preferred_name} moves [[from {previous_title} ]]into the role of {title} in {department}, starting {date}.\n\n[[{note}]]\n\nPlease join us in congratulating {first_name}!",
+  "group": "announce",
+  "label": "Promotion or transfer",
+  "order": 2,
+  "subject": "Congratulations, {first_name}",
+  "to": "All staff",
+  "when": "Every promotion or transfer. Calendar reminder in week 1."
+ },
+ "separation_form": {
+  "body": "Hi {first_name},\n\nAttached is your Employer Separation Form. Your last day worked is {date}. Payroll will include final pay details. Please reach out with any questions.\n\nMeheerah, Human Resources",
+  "label": "Employer Separation Form",
+  "order": 7,
+  "subject": "Your separation information",
+  "to": "Departing employee",
+  "when": "Every departure. Due the day after the last day."
+ },
+ "teamlogic_lockout": {
+  "body": "Hi TeamLogic,\n\nPlease lock {name}'s Windows, email and server accounts at the end of the day on {date}, and set an auto-reply on their mailbox. {manager} will confirm where email should forward.\n\nThank you,\nMeheerah",
+  "label": "TeamLogic lockout",
+  "order": 5,
+  "subject": "Account lockout: {name}, last day {date}",
+  "to": "TeamLogic support",
+  "when": "Everyone with a company email. Due on the last day."
+ }
+}
