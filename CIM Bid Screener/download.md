@@ -5,10 +5,10 @@ The skill is a single file, `cim-bid-screener.zip`. You download it from GitHub,
 ## Step 1: Download the zip
 
 1. Sign in to GitHub. This repository is private, so you need to be invited to it first.
-2. Open the [Skill folder](Skill/) and click **cim-bid-screener.zip**.
+2. Open the [Sales Skill folder](Sales%20Skill/) or the [Skill folder](Skill/) and click **cim-bid-screener.zip**.
 3. Click the **download icon** (the arrow pointing down, at the top right of the file view). The file saves to your Downloads folder.
 
-Prefer to download everything? On the repository's main page, click the green **Code** button, then **Download ZIP**. Inside, open `CIM Bid Screener/Skill/` and use the `cim-bid-screener.zip` there. Don't upload the big zip to Claude, only the small one inside it.
+Prefer to download everything? On the repository's main page, click the green **Code** button, then **Download ZIP**. Inside, open `CIM Bid Screener/Sales Skill/` (or `Skill/`) and use the `cim-bid-screener.zip` there. Don't upload the big zip to Claude, only the small one inside it.
 
 ## Step 2: Add it to Claude
 
