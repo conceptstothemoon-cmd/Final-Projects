@@ -1,0 +1,49 @@
+All companies, people and projects below are made up for testing.
+
+===== INVITE 1 =====
+From: Pat Example <pat@summitridge.example>
+Sent: Monday, November 30, 2026
+Subject: Bid Invite - Example Medical Pavilion Expansion
+
+Pat Example from Summit Ridge Builders has invited you to bid on Example Medical Pavilion Expansion (BuildingConnected).
+Bid package: 06 40 00 Architectural Woodwork
+Bids due: December 18, 2026 at 2:00 PM MT
+Location: 100 Example Ave, Colorado Springs, CO 80903
+Drawings: 100% CD. View plans and specs: https://app.buildingconnected.example/rfp/123
+Award basis: Negotiated
+Two-story clinic addition with nurse stations, exam rooms and lobby millwork.
+
+===== INVITE 2 =====
+From: Sam Sample <sam@fastline.example>
+Sent: Monday, November 30, 2026
+Subject: Hotel lobby pricing
+
+Hi, Fastline Build Group would like a price for the lobby feature wall and front desk at the Example Hotel Lobby Refresh, 400 Mock Rd, Santa Fe, NM 87501. Plans at https://files.fastline.example/hotel. Due December 21, 2026.
+Thanks, Sam
+
+===== INVITE 3 =====
+From: Procore <noreply@procore.example>
+Sent: Monday, November 30, 2026
+Subject: Brand New Contractors LLC has invited you to bid
+
+Brand New Contractors LLC has invited you to bid on Example Community Center.
+Location: 500 Test Ln, Boise, ID 83702
+Bid due: January 8, 2027
+Scope: restroom vanities and community room cabinets. View bid documents in Procore.
+
+===== INVITE 4 =====
+From: Jo Demo <jo@prairiewind.example>
+Sent: Monday, November 30, 2026
+Subject: SmartBid - Example Office Tenant Finish
+
+Prairie Wind Construction is inviting you to bid on Example Office Tenant Finish (SmartBid).
+Location: 300 Demo Blvd, Denver, CO 80202
+Drawings: DD set. Bids due January 12, 2027. Project documents: https://smartbid.example/p/77
+Break room and reception desk millwork.
+
+===== INVITE 5 =====
+From: Pat Example <pat@summitridge.example>
+Sent: Tuesday, December 1, 2026
+Subject: Addendum 2 - Example Medical Pavilion Expansion
+
+Summit Ridge Builders has issued Addendum 2 for Example Medical Pavilion Expansion: revised finish schedule. Bid date is unchanged, December 18, 2026.
