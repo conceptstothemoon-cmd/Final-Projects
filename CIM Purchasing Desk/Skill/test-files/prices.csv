@@ -1,0 +1,8 @@
+vendor,vendor_part,description,unit,price,effective_date,source_doc,old_price,pallet_price,category
+Example Hardware Co,SLD-16,Full ext slide 16in pair,PR,14.20,2026-12-01,example-price-sheet.xlsx,13.80,,Hardware
+Example Hardware Co,SLD-18,Full ext slide 18in pair,PR,15.10,2026-12-01,example-price-sheet.xlsx,14.60,,Hardware
+Example Hardware Co,SLD-20,Full ext slide 20in pair,PR,1.61,2026-12-01,example-price-sheet.xlsx,15.40,,Hardware
+Example Hardware Co,SLD-22,Full ext slide 22in pair,PR,17.00,2026-12-01,example-price-sheet.xlsx,16.20,,Hardware
+Example Hardware Co,HNG-110,Clip hinge 110 soft close,EA,4.10,2026-12-01,example-price-sheet.xlsx,2.50,,Hardware
+Example Finishes,LAC-1,Clear lacquer 1 gallon,GA,42.00,2026-12-01,example-price-sheet.xlsx,40.00,,Finishes
+Example Finishes,LAC-5,Clear lacquer 5 gallon pail,QT,180.00,2026-12-01,example-price-sheet.xlsx,175.00,,Finishes

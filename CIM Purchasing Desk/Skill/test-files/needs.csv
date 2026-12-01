@@ -1,0 +1,5 @@
+job,job_name,vendor_part,description,qty,unit_price,vendor,need_by,pack_qty
+24-101,Example Clinic,SLD-18,Full ext slide 18in pair,40,15.10,Example Hardware Co,2026-12-20,10
+24-102,Example School,SLD-18,Full ext slide 18in pair,25,15.10,Example Hardware Co,2026-12-28,10
+24-102,Example School,LAC-1,Clear lacquer 1 gallon,6,42.00,Example Finishes,2026-12-10,
+24-103,Example Office,HNG-110,Clip hinge 110 soft close,120,,,2027-01-15,

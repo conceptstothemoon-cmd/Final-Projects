@@ -4,7 +4,7 @@ The skill is a single file, `spec-desk.zip`. You download it from GitHub, then u
 
 ## Step 1: Download the zip
 
-1. Sign in to GitHub. This repository is private, so you need to be invited to it first.
+1. This repository is public, so you don't need to sign in to GitHub to download it.
 2. Open the [Skill folder](Skill/) and click **spec-desk.zip**.
 3. Click the **download icon** (the arrow pointing down, at the top right of the file view). The file saves to your Downloads folder.
 
