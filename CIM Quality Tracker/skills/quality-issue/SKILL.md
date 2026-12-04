@@ -73,7 +73,7 @@ After collecting the fields, construct the issue document:
 }
 ```
 
-Use the ArtifactData tool to write this document to the shared dashboard's 
+Use the artifact database tool (called ArtifactData, or db_query / db_write / db_get depending on the app) to write this document to the shared dashboard's 
 `issues` collection. The dashboard artifact URL is stored in 
 `references/dashboard-info.md` — read it to get the artifact URL.
 
